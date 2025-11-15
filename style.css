@@ -1,0 +1,222 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f2f1ee;
+  color: #5e5c5a;
+  display: flex;
+}
+
+/* 左側導覽欄 */
+.sidebar {
+  width: 200px;
+  height: 100vh;
+  background-color: #d8d4cf;
+  padding: 20px;
+  box-sizing: border-box;
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.nav-links {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #5e5c5a;
+  font-size: 20px;
+  padding: 8px 10px;
+  background-color: #e6e3df;
+  border-radius: 10px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar a:hover {
+  background-color: #c7c3bf;
+}
+
+/* 內容區 */
+.content {
+  margin-left: 240px;
+  padding: 40px;
+  line-height: 1.8;
+  font-size: 22px;
+}
+
+/* 標題色 */
+h2 {
+  color: #7f7b78;
+}
+
+/* 圖片樣式 */
+.photo {
+  width: 250px;
+  border-radius: 15px;
+  margin: 10px 0;
+}
+
+/* 大頭貼樣式 */
+.avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto;
+  border: 4px solid #e6e3df;
+}
+
+/* 經驗區塊 */
+.exp-item {
+  margin: 20px 0;
+  background-color: #e8e6e3;
+  padding: 15px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.exp-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #5e5c5a;
+}
+
+.exp-photos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.exp-photos .photo {
+  width: 200px;
+  max-width: 100%;
+  margin: 0;
+}
+
+.exp-text {
+  font-size: 18px;
+  margin-top: 5px;
+  color: #6c6967;
+}
+
+/* 關於我：圖片 + 文字排版 */
+.about-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.about-photo {
+  width: 260px;
+}
+
+.about-text {
+  max-width: 600px;
+  font-size: 18px;
+}
+
+/* 技能區 */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.skill-card {
+  background-color: #e8e6e3;
+  padding: 15px;
+  border-radius: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+}
+
+.skill-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* YouTube 按鈕 */
+.yt-btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background-color: #522121;
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.yt-btn:hover {
+  background-color: #000000;
+}
+
+/* 圓形進度條 */
+.circle-wrap {
+  width: 120px;
+  height: 120px;
+  position: relative;
+}
+
+.circle-wrap svg {
+  transform: rotate(-90deg);
+}
+
+.circle-bg,
+.circle-progress {
+  fill: none;
+  stroke-width: 10;
+}
+
+.circle-bg {
+  stroke: #d0ccc7;
+}
+
+.circle-progress {
+  stroke: #a49f99;
+  stroke-linecap: round;
+  stroke-dasharray: 314;
+  stroke-dashoffset: 314;
+  transition: stroke-dashoffset 1.2s ease-out;
+}
+
+.circle-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.circle-center .percent {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.circle-center .label {
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* 連結樣式（IG / FB） */
+.link {
+  color: #3b3b3b;
+  text-decoration: underline;
+}
